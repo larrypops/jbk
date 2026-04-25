@@ -6,13 +6,13 @@ import { Eye, Quote, Target, Users2, Workflow } from "lucide-react";
 
 export default function About() {
   const expertise = [
-    { title: "Production video", icon: Workflow },
-    { title: "Couverture evenementielle", icon: Eye },
+    { title: "Production vidéo", icon: Workflow },
+    { title: "Couverture événementielle", icon: Eye },
     { title: "Casting & direction artistique", icon: Users2 },
-    { title: "Equipements professionnels", icon: Target },
+    { title: "Équipements professionnels", icon: Target },
   ];
 
-  const team = ["Realisateurs", "Cadreurs", "Monteurs", "Acteurs"];
+  const team = ["Réalisateurs", "Cadreurs", "Monteurs", "Acteurs"];
 
   return (
     <div className="pt-32 pb-24">
@@ -25,9 +25,9 @@ export default function About() {
                 JBK <span className="text-gold">FILMS</span>
               </h1>
               <p className="text-xl text-text-para leading-relaxed max-w-xl">
-                JBK FILMS est une agence de production audiovisuelle basee au Cameroun,
-                specialisee dans la creation de contenus visuels professionnels pour entreprises,
-                artistes et evenements.
+                JBK FILMS est une agence de production audiovisuelle basée au Cameroun,
+                spécialisée dans la création de contenus visuels professionnels pour entreprises,
+                artistes et événements.
               </p>
             </div>
             <div className="relative">
@@ -49,8 +49,8 @@ export default function About() {
           <Target className="w-12 h-12 text-gold mx-auto mb-8" />
           <h2 className="text-3xl md:text-5xl font-display font-bold mb-8">Notre Mission</h2>
           <p className="text-2xl text-text-soft italic">
-            "Aider nos clients a ameliorer leur image grace a des productions de qualite,
-            modernes et adaptees aux standards actuels."
+            "Aider nos clients à améliorer leur image grâce à des productions de qualité,
+            modernes et adaptées aux standards actuels."
           </p>
         </div>
       </section>
@@ -88,10 +88,10 @@ export default function About() {
               </div>
             </div>
             <div className="flex-1 order-1 md:order-2">
-              <h2 className="text-4xl md:text-6xl font-display font-bold mb-8">Notre Equipe</h2>
+              <h2 className="text-4xl md:text-6xl font-display font-bold mb-8">Notre Équipe</h2>
               <p className="text-lg text-text-para mb-8 leading-relaxed">
-                Une equipe passionnee composee de realisateurs, cadreurs, monteurs et acteurs
-                devoues a la reussite de vos projets.
+                Une équipe passionnée composée de réalisateurs, cadreurs, monteurs et acteurs
+                dévoués à la réussite de vos projets.
               </p>
               <div className="w-full h-1.5 bg-gold/10 rounded-full overflow-hidden">
                 <motion.div
@@ -111,10 +111,10 @@ export default function About() {
           <Quote className="w-16 h-16 text-gold mx-auto mb-12 opacity-30" />
           <h2 className="text-4xl md:text-6xl font-display font-bold mb-8">Notre Vision</h2>
           <p className="text-2xl text-text-main mb-16 leading-relaxed">
-            Devenir une reference en Afrique dans la production audiovisuelle et la creation de contenus impactants.
+            Devenir une référence en Afrique dans la production audiovisuelle et la création de contenus impactants.
           </p>
           <div className="bg-text-main text-noir-deep px-10 py-6 rounded-2xl inline-block font-display font-bold text-xl uppercase tracking-widest">
-            "Votre image merite une production professionnelle."
+            "Votre image mérite une production professionnelle."
           </div>
         </div>
       </section>
@@ -124,7 +124,7 @@ export default function About() {
           href="/contact"
           className="gold-gradient text-noir-deep px-12 py-5 rounded-full font-bold text-lg uppercase transition-all gold-glow hover:scale-105"
         >
-          Demarrer un projet ensemble
+          Démarrer un projet ensemble
         </Link>
       </div>
     </div>

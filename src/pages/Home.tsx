@@ -44,7 +44,7 @@ export default function Home() {
             className="text-5xl md:text-8xl font-display font-bold tracking-tight mb-8"
           >
             L&apos;excellence <br />
-            <span className="text-gold italic">cinematographique</span>
+            <span className="text-gold italic">cinématographique</span>
           </motion.h1>
 
           <motion.p
@@ -53,7 +53,7 @@ export default function Home() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="text-xl md:text-2xl text-text-para max-w-3xl mx-auto mb-12 leading-relaxed"
           >
-            JBK FILMS accompagne marques, artistes et evenements avec des contenus visuels professionnels et impactants.
+            JBK FILMS accompagne marques, artistes et événements avec des contenus visuels professionnels et impactants.
           </motion.p>
 
           <motion.div
@@ -73,7 +73,7 @@ export default function Home() {
               href="/contact"
               className="bg-noir-card border border-white/10 text-white px-8 py-4 rounded-full font-bold flex items-center gap-3 hover:bg-gris-sep transition-all"
             >
-              Notre materiel
+              Notre matériel
               <Camera className="w-4 h-4 text-gold" />
             </Link>
           </motion.div>
@@ -105,7 +105,7 @@ export default function Home() {
           <div className="mt-20 text-center">
             <h2 className="text-2xl md:text-4xl font-display italic text-text-main max-w-2xl mx-auto">
               "On ne filme pas juste des images. <br />
-              <span className="text-gold">On cree de l&apos;impact.</span>"
+              <span className="text-gold">On crée de l&apos;impact.</span>"
             </h2>
           </div>
         </div>
@@ -119,7 +119,7 @@ export default function Home() {
               <h2 className="text-4xl md:text-6xl font-display font-bold">Nos Services</h2>
             </div>
             <p className="text-text-para max-w-sm mb-2">
-              Des solutions audiovisuelles completes adaptees a vos besoins specifiques.
+              Des solutions audiovisuelles complètes adaptées à vos besoins spécifiques.
             </p>
           </div>
 
@@ -168,7 +168,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="mb-20 text-center">
             <h2 className="text-4xl md:text-6xl font-display font-bold mb-6 italic">
-              Nos materiels en <span className="text-gold">vente</span>
+              Nos matériels en <span className="text-gold">vente</span>
             </h2>
             <div className="w-20 h-1.5 bg-gold mx-auto"></div>
           </div>
@@ -208,8 +208,8 @@ export default function Home() {
             Une image professionnelle <br /> change tout
           </h2>
           <p className="text-noir-deep/80 text-xl md:text-2xl max-w-3xl mx-auto font-medium leading-relaxed">
-            Dans un monde visuel, la qualite de votre image determine votre impact.
-            JBK FILMS vous aide a produire du contenu qui attire, engage et convertit.
+            Dans un monde visuel, la qualité de votre image détermine votre impact.
+            JBK FILMS vous aide à produire du contenu qui attire, engage et convertit.
           </p>
         </div>
       </section>

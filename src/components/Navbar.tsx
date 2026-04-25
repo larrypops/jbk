@@ -26,7 +26,7 @@ export default function Navbar() {
 
   const navLinks = [
     { name: "Accueil", path: "/" },
-    { name: "A Propos", path: "/a-propos" },
+    { name: "À Propos", path: "/a-propos" },
     { name: "Contact", path: "/contact" },
   ];
 

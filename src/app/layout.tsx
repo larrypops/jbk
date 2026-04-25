@@ -7,7 +7,7 @@ import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 export const metadata: Metadata = {
   title: "JBK FILMS | Production audiovisuelle & casting au Cameroun",
   description:
-    "Production audiovisuelle & casting au Cameroun. JBK FILMS accompagne marques, artistes et evenements avec des contenus visuels professionnels et impactants.",
+    "Production audiovisuelle & casting au Cameroun. JBK FILMS accompagne marques, artistes et événements avec des contenus visuels professionnels et impactants.",
   icons: {
     icon: "/images/logo.jpg",
     shortcut: "/images/logo.jpg",

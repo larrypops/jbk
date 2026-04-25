@@ -27,7 +27,7 @@ export default function Footer() {
             </Link>
             <p className="text-text-para max-w-sm text-lg leading-relaxed mb-8">
               Expert en production audiovisuelle et casting au Cameroun.
-              Nous transformons vos visions en realites cinematographiques.
+              Nous transformons vos visions en réalités cinématographiques.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="bg-noir-deep p-3 rounded-full hover:bg-gold transition-colors group">
@@ -49,7 +49,7 @@ export default function Footer() {
                 <Link href="/" className="hover:text-gold transition-colors">Accueil</Link>
               </li>
               <li>
-                <Link href="/a-propos" className="hover:text-gold transition-colors">A Propos</Link>
+                <Link href="/a-propos" className="hover:text-gold transition-colors">À Propos</Link>
               </li>
               <li>
                 <Link href="/contact" className="hover:text-gold transition-colors">Contact</Link>
@@ -86,7 +86,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center text-text-soft text-sm">
-          <p>© {new Date().getFullYear()} JBK FILMS. Tous droits reserves.</p>
+          <p>© {new Date().getFullYear()} JBK FILMS. Tous droits réservés.</p>
           <p className="mt-4 md:mt-0">Design & Impact au Cameroun</p>
         </div>
       </div>

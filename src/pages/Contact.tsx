@@ -6,10 +6,10 @@ import { CheckCircle2, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-
 export default function Contact() {
   const demandTypes = [
     "Clip musical",
-    "Video entreprise",
-    "Evenement",
+    "Vidéo entreprise",
+    "Événement",
     "Casting",
-    "Location materiel",
+    "Location matériel",
   ];
 
   return (
@@ -20,7 +20,7 @@ export default function Contact() {
             Contactez-<span className="text-gold">nous</span>
           </h1>
           <p className="text-xl text-text-para max-w-2xl mx-auto">
-            Vous avez un projet ? Nous avons l&apos;expertise pour le realiser. Parlons-en des aujourd&apos;hui.
+            Vous avez un projet ? Nous avons l&apos;expertise pour le réaliser. Parlons-en dès aujourd&apos;hui.
           </p>
         </div>
 
@@ -38,7 +38,7 @@ export default function Contact() {
                     <Phone className="w-6 h-6 text-gold group-hover:text-noir-deep" />
                   </div>
                   <div>
-                    <span className="block text-text-soft text-sm uppercase tracking-widest font-bold mb-1">Telephone</span>
+                    <span className="block text-text-soft text-sm uppercase tracking-widest font-bold mb-1">Téléphone</span>
                     <span className="text-xl font-bold text-text-main">6 78 03 27 46</span>
                   </div>
                 </a>
@@ -78,7 +78,7 @@ export default function Contact() {
                     <Clock className="w-6 h-6 text-gold" />
                   </div>
                   <div>
-                    <span className="block text-text-soft text-sm uppercase tracking-widest font-bold mb-1">Disponibilite</span>
+                    <span className="block text-text-soft text-sm uppercase tracking-widest font-bold mb-1">Disponibilité</span>
                     <span className="text-xl font-bold text-text-main">Disponible sur rendez-vous</span>
                   </div>
                 </div>
@@ -126,11 +126,11 @@ export default function Contact() {
             <div className="mt-16 gold-gradient p-8 rounded-2xl text-noir-deep gold-glow">
               <h3 className="text-2xl font-bold mb-4 uppercase">Besoin d&apos;un devis ?</h3>
               <p className="font-medium opacity-80 leading-relaxed mb-6">
-                Precisez votre type de demande (Clip, Corporate, Mariage...) et nous vous repondrons avec une proposition adaptee a votre budget et vos objectifs.
+                Précisez votre type de demande (Clip, Corporate, Mariage...) et nous vous répondrons avec une proposition adaptée à votre budget et vos objectifs.
               </p>
               <div className="flex items-center gap-2 font-bold text-sm">
                 <div className="w-2 h-2 bg-noir-deep rounded-full animate-pulse"></div>
-                DISPONIBLE IMMEDIATEMENT
+                DISPONIBLE IMMÉDIATEMENT
               </div>
             </div>
           </div>
